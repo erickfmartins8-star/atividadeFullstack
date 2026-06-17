@@ -2,3 +2,6 @@
 Projeto de Controle de Versões
 Responsável: Seu Nome
 Curso: Programador FullStack
+ Levantamento de requisitos
+ Desenvolvimento
+ Testes
